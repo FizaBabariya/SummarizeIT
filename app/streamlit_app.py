@@ -24,7 +24,7 @@ Answer:
 """
 
 # Streamlit UI
-st.title("📄 Local LLM Document Q&A with Ollama")
+st.title("SummarizeIT")
 
 question = st.text_input("Enter your question:")
 uploaded_file = st.file_uploader("Upload a document (.txt)", type=["txt"])
